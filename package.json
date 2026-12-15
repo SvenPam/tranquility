@@ -38,6 +38,7 @@
   "overrides": {
     "chokidar": "4.0.3",
     "argparse": "2.0.1",
-    "fflate": "0.7.5"
+    "fflate": "0.7.5",
+    "css-what": "8.1.0"
   }
 }
