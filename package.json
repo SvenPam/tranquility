@@ -17,7 +17,7 @@
     "test:remote": "TEST_MODE=http node --test \"tests/urls.test.mjs\""
   },
   "devDependencies": {
-    "@11ty/eleventy": "3.1.6",
+    "@11ty/eleventy": "3.2.0",
     "@fontsource/jetbrains-mono": "5.3.0",
     "@resvg/resvg-js": "2.6.2",
     "autoprefixer": "10.6.1",
@@ -25,20 +25,21 @@
     "bootstrap": "4.0.0-beta.2",
     "cheerio": "1.2.0",
     "clean-css": "5.3.3",
+    "domutils": "file:config/domutils-compat",
     "gray-matter": "4.0.3",
     "postcss": "8.5.30",
     "sass": "1.77.8",
     "satori": "0.56.1",
     "satori-html": "0.3.2",
     "sharp": "0.35.5",
-    "turndown": "7.2.4",
-    "turndown-plugin-gfm": "1.0.2",
     "zod": "4.6.7"
   },
   "overrides": {
     "chokidar": "4.0.3",
     "argparse": "2.0.1",
     "fflate": "0.7.5",
+    "domutils": "$domutils",
+    "parse5": "8.1.1",
     "css-what": "8.1.0"
   }
 }
