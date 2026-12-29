@@ -32,16 +32,14 @@
     "satori": "0.56.1",
     "satori-html": "0.3.2",
     "sharp": "0.35.5",
-    "turndown": "7.2.4",
-    "turndown-plugin-gfm": "1.0.2",
     "zod": "4.6.7"
   },
   "overrides": {
     "chokidar": "4.0.3",
     "argparse": "2.0.1",
     "fflate": "0.7.5",
-    "css-what": "8.1.0",
     "domutils": "$domutils",
-    "parse5": "8.1.1"
+    "parse5": "8.1.1",
+    "css-what": "8.1.0"
   }
 }
